@@ -2,6 +2,10 @@
 
 ## AFK notification
 
+Shows a little message in chat for every 15s you've been afk.
+
+<img width="348" height="130" alt="image" src="https://github.com/user-attachments/assets/dafa9636-7e53-4356-8d0f-fc548c986687" />
+
 <details>
 <summary>LUA code</summary>
 
