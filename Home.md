@@ -4,7 +4,7 @@
 
 Shows a little message in chat for every 15s you've been afk.
 
-<img width="348" height="130" alt="image" src="https://github.com/user-attachments/assets/dafa9636-7e53-4356-8d0f-fc548c986687" />
+<img width="297" height="84" alt="image" src="https://github.com/user-attachments/assets/04ee1714-224c-4670-9d55-18350b2bf002" />
 
 <details>
 <summary>LUA code</summary>
