@@ -84,3 +84,44 @@ LgzuRTlmuu8VlcduO4Od2lRShK)121HdklsFmMB1B7Kft8F8QSNYN9Lew7AzWEzVOXKZ5356j858sotb
 ```
 
 </details>
+
+## Group say
+
+Automatically picks the best channel based on group size when typing `/gr <message>`
+
+<details>
+<summary>LUA script</summary>
+
+```lua
+function getGroupChatCommand()
+  if IsInGroup(LE_PARTY_CATEGORY_INSTANCE) then
+    return "/i ";
+  elseif IsInRaid(LE_PARTY_CATEGORY_HOME) then
+    return "/ra ";
+  elseif IsInGroup(LE_PARTY_CATEGORY_HOME) then
+    return "/p ";
+  else
+    return "/s ";
+  end 
+end
+
+function onChatInputChanged(input)
+  local text = input:GetText();
+  if text:sub(1, 4) == "/gr " then
+    input:SetText(getGroupChatCommand()..text:sub(5));
+  end
+end
+
+PostHookScript(ChatFrame1EditBox, "OnTextChanged", function(input) onChatInputChanged(input) end);
+```
+
+</details>
+
+<details>
+<summary>Import code</summary>
+
+```
+fkz0VPlmqC8)x4PsYIlMS9IgFWrykKFtncV4lL2bvSzAlPCK4EP)TVRcm93cZfsAP3D9ZDF)c0X0uAIIFsqtwy0nvwwn)tAsUUaJSVrLdsTYYkfWL0bh4qG(0jUQG4BJTmltU3YIQJuxYt(xy2M5Bt3LfmpnCX6T7YIwLKoFvqOVLbheQ2l5EmcOXGS9EuIltBtiowl6jULllga4Y1VDpyg(W0(T57pWv9)0gQK6BkrvGBXUTyB8v)tRCoxKQQbWxuLIcI0DOZdpQZ5hXzqCgSSzON6YnzHasXie)PxDAxjtQBENm(bl7jCUNnZncLgC9NIOLsshLb)eoA03aF23)gr0lHn6AyPw)rsUrwbe3LF1G)UmoSqcVOpJtH3ALRbD6YdJ0R7EnEh57AMRVuGs)6p
+```
+
+</details>
