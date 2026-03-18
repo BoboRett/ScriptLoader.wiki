@@ -1,6 +1,5 @@
 # ScriptLoader scripts
 
-
 ## AFK notification
 
 Shows a little message in chat for every 15s you've been afk.
